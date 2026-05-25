@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>
+    Registro Mascotas
+  </title>
+
+  <link
+    rel="stylesheet"
+    href="style.css"
+  >
+
+  <script
+    src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"
+  ></script>
+
+</head>
+
+<body>
+
+  <header class="navbar">
+
+    <h1>
+      🐱 Registro Mascotas
+    </h1>
+
+    <button onclick="obtenerMascotas()">
+      Ver Mascotas
+    </button>
+    <input
+  type="text"
+  id="buscarNombre"
+  placeholder="Buscar por nombre o rut"
+>
+
+<button onclick="buscarMascota()">
+  Buscar
+</button>
+
+  </header>
+
+
+  <section class="formulario">
+
+    <h2>
+      Nueva Mascota
+    </h2>
+
+    <input
+      type="text"
+      id="nombre"
+      placeholder="Nombre"
+    >
+
+    <input
+      type="text"
+      id="rut"
+      placeholder="Rut dueño"
+    >
+
+    <button onclick="agregarMascota()">
+      Agregar Mascota
+    </button>
+
+  </section>
+
+
+  <section
+    id="resultado"
+    class="cards"
+  ></section>
+
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
